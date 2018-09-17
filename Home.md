@@ -4,7 +4,7 @@ A continuación se muestra un índice con las ampliaciones que se van a realizar
 #### [Ampliación clase Point](Ampliación-clase-Point)
 #### [Ampliación clase User](Ampliación-clase-User)
 #### [Ampliación clase DecimalCollection](Ampliación-clase-DecimalCollection)
-#### [Ampliaciones clase Fraction](Ampliaciones-clase-Fraction)
+#### [[issue#06] Ampliación de la clase Fraction: isEquivalente](%5Bissue%2306%5D-Ampliación-de-la-clase-Fraction:-isEquivalente)
 
 
 
