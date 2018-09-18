@@ -1,6 +1,6 @@
 ### Saber si una fracción es propia o impropia de la clase Fraction
 
-En esta tarea se pide la implementación del método propiaImpropia, el cual, recibirá una instancia de la clase Fraction y devolverá un string con el valor _**"propia"**_ si la función dada es propia y, si la función es impropia, devolverá un string con el valor _**"impropia"**_.
+En esta tarea se pide la implementación del método propiaImpropia, el cual, devolverá un string con el valor _**"propia"**_ si la función dada es propia y, si la función es impropia, devolverá un string con el valor _**"impropia"**_.
 
 * _**NOTA**_: Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias el resto.
 
