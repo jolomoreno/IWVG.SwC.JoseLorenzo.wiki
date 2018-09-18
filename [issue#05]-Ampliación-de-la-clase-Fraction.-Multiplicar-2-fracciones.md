@@ -1,6 +1,6 @@
 ### Multiplicación de dos fracciones de la clase Fraction
 
-En esta tarea se pide la implementación del método multiplicar, el cual, habiendo instanciado previamente dos objetos de la clase Fraction, devolverá la multplicación de ambas fracciones.
+En esta tarea se pide la implementación del método multiplicar, el cual, devolverá la multplicación de dos fracciones.
 + _**NOTA**_: Se puede apoyar de métodos ya implementados como getNumerador y getDenominador.
 
 Adicionalmente, para que la tarea quede cerrada, se ha de añadir el testMultiplicar a la clase FractionTest y que la ejecución de los tests se realice de manera satisfactoria.
