@@ -9,5 +9,5 @@ Adicionalmente, para que la tarea quede cerrada, se ha de añadir el testToUpper
 3. Se implementan las pruebas de la nueva funcionalidad.
 4. Se desarrolla la funcionalidad.
 5. Se ejecuta la batería de pruebas. El orden de pruebas será ascendente: _**método -> clase UserTest -> proyecto**_.
-6. Una vez pasadas las pruebas, se sube la rama local al repositorio remoto.
+6. Una vez pasadas las pruebas, se sube la rama local local a la rama _**issue#02**_ en el repositorio remoto. En ningún caso se realizará merge con el resto de ramas (master, develop, ...).
 7. Se cierra la tarea.
