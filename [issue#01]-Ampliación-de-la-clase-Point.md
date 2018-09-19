@@ -9,6 +9,6 @@ Adicionalmente, para que la tarea quede cerrada, se ha de añadir el testSetX y 
 3. Se implementan las pruebas de la nueva funcionalidad.
 4. Se desarrolla la funcionalidad.
 5. Se ejecuta la batería de pruebas. El orden de pruebas será ascendente: _**método -> clase PointTest -> proyecto**_.
-6. Una vez pasadas las pruebas, se sube la rama local a la rama _**issue#01**_ en el repositorio remoto. En ningún caso se realizará merge con el resto de ramas (master, develop, ...).
+6. Una vez pasadas las pruebas, realizará la fusión de la rama con _**issue#01**_ con _**develop**_.
 7. Se cierra la tarea.
 
