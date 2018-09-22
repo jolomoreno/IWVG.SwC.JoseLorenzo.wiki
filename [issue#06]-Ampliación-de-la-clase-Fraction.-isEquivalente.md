@@ -11,5 +11,5 @@ Adicionalmente, para que la tarea quede cerrada, se ha de añadir el testIsEquiv
 3. Se implementan las pruebas de la nueva funcionalidad.
 4. Se desarrolla la funcionalidad.
 5. Se ejecuta la batería de pruebas. El orden de pruebas será ascendente: _**método -> clase PointTest -> proyecto**_.
-6. Una vez pasadas las pruebas, realizará la fusión de la rama con _**issue#06**_ con _**develop**_ y, además, se subirá la rama local (_**issue#06**_) a remoto.  
+6. Una vez pasadas las pruebas, realizará la fusión de la rama _**issue#06**_ con _**develop**_ y, además, se subirá la rama local (_**issue#06**_) a remoto.  
 7. Se cierra la tarea.
